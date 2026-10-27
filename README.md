@@ -59,8 +59,36 @@ Weighing Machines </br>
 
 ## CIRCUIT DIAGRAM
 
-## PROGRAM
+<img width="1227" height="852" alt="image" src="https://github.com/user-attachments/assets/4eb086e8-3f83-47fe-8ac4-c4de55e3e7c4" />
 
+## PROGRAM
+```
+
+void setup()
+{
+  pinMode(9, OUTPUT);
+}
+
+void loop()
+{
+  digitalWrite(9, HIGH);  // LED ON
+  delay(1000);
+
+  digitalWrite(9, LOW);   // LED OFF
+  delay(1000);
+}
+
+```
 ## OUTPUT
 
+## ON
+
+<img width="1915" height="1051" alt="image" src="https://github.com/user-attachments/assets/91d8aacf-2027-42d9-857a-452887d02b57" />
+
+## OFF
+
+<img width="1885" height="1011" alt="image" src="https://github.com/user-attachments/assets/870d20d6-a7ff-4916-8b42-63da1b0156ac" />
+
 ## RESULT
+
+The project designed and implemented a system for LED control using an Arduino microcontroller and a push button successfully.
