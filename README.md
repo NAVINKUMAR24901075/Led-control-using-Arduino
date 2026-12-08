@@ -59,23 +59,25 @@ Weighing Machines </br>
 
 ## CIRCUIT DIAGRAM
 
-<img width="1227" height="852" alt="image" src="https://github.com/user-attachments/assets/4eb086e8-3f83-47fe-8ac4-c4de55e3e7c4" />
+<img width="1220" height="852" alt="image" src="https://github.com/user-attachments/assets/9c832fc5-77ff-440d-858f-d0167165cfcf" />
 
 ## PROGRAM
 ```
+int led = 7;
+int sw1 = 2;
 
-void setup()
+void setup() 
 {
-  pinMode(9, OUTPUT);
+  pinMode(7,OUTPUT);  
+  pinMode(2,INPUT);
 }
 
-void loop()
+void loop() 
 {
-  digitalWrite(9, HIGH);  // LED ON
-  delay(1000);
-
-  digitalWrite(9, LOW);   // LED OFF
-  delay(1000);
+  digitalWrite(7,HIGH);
+  delay(1500);
+  digitalWrite(7,LOW);
+  delay(1500);
 }
 
 ```
@@ -83,11 +85,11 @@ void loop()
 
 ## ON
 
-<img width="1915" height="1051" alt="image" src="https://github.com/user-attachments/assets/91d8aacf-2027-42d9-857a-452887d02b57" />
+<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/369bbc31-28cf-4854-b23f-696432dd5ea9" />
 
 ## OFF
 
-<img width="1885" height="1011" alt="image" src="https://github.com/user-attachments/assets/870d20d6-a7ff-4916-8b42-63da1b0156ac" />
+<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/9373ec7c-7b6e-456f-901e-bff1c345243b" />
 
 ## RESULT
 
